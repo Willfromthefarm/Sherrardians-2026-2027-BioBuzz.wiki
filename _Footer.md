@@ -1,0 +1,1 @@
+This project is managed by the Sherrardians of the Galaxy First Tech Challenge team 31893. Reach out to Mr. Fritch at fritchl@sherrard.us for any questions regarding the team. We would love to hear your thoughts, advice, and questions regarding this project.
